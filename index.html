@@ -2,279 +2,328 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>XIMERMJ — Official Website</title>
-  <meta name="description" content="XIMERMJ — Independent electronic music from Buffalo, New York.">
-  <meta name="theme-color" content="#ffffff">
+<title>XIMERMJ — Official Website</title>
+<meta name="description" content="XIMERMJ — Independent electronic music from Buffalo, New York.">
 
-  <style>
-    :root {
-      --background: #ffffff;
-      --foreground: #111111;
-      --secondary: #777777;
-      --line: #dedede;
-    }
+<style>
+:root {
+  --black: #292929;
+  --grey: #777;
+  --line: #e9e9e9;
+  --white: #fff;
+  --soft: #f7f7f7;
+}
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    body {
-      background: var(--background);
-      color: var(--foreground);
-      font-family: Arial, Helvetica, sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
+body {
+  background: var(--white);
+  color: var(--black);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
-    header {
-      height: 76px;
-      padding: 0 5vw;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid var(--line);
-    }
+header {
+  height: 85px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
 
-    .logo {
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 25px;
-      font-weight: 700;
-      letter-spacing: -1.5px;
-    }
+.logo {
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
 
-    nav {
-      display: flex;
-      gap: 30px;
-    }
+nav {
+  display: flex;
+  gap: 35px;
+}
 
-    nav a {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      transition: opacity 0.2s ease;
-    }
+nav a {
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--grey);
+}
 
-    nav a:hover,
-    .text-link:hover {
-      opacity: 0.5;
-    }
+nav a:hover,
+a:hover {
+  opacity: .65;
+}
 
-    main {
-      padding: 0 5vw;
-    }
+main {
+  max-width: 1600px;
+  margin: auto;
+  padding: 0 7%;
+}
 
-    .hero {
-      min-height: 65vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 80px 0;
-      border-bottom: 1px solid var(--line);
-    }
+.page-grid {
+  display: grid;
+  grid-template-columns: 31% 69%;
+  min-height: 80vh;
+}
 
-    .eyebrow,
-    .section-label {
-      color: var(--secondary);
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
+.sidebar {
+  padding: 100px 55px 80px 0;
+}
 
-    .hero h1 {
-      font-size: clamp(64px, 15vw, 190px);
-      font-weight: 700;
-      letter-spacing: -0.09em;
-      line-height: 0.95;
-      margin: 35px 0;
-      overflow-wrap: anywhere;
-    }
+.sidebar-label {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-bottom: 28px;
+}
 
-    .hero-bottom {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 30px;
-    }
+.sidebar-item {
+  display: block;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
 
-    .hero-bottom p {
-      max-width: 340px;
-      font-size: 13px;
-      line-height: 1.6;
-    }
+.content {
+  padding: 100px 0 100px 7%;
+  max-width: 900px;
+}
 
-    .text-link {
-      display: inline-block;
-      width: fit-content;
-      padding-bottom: 7px;
-      border-bottom: 1px solid var(--foreground);
-      font-size: 11px;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      transition: opacity 0.2s ease;
-    }
+.eyebrow {
+  color: var(--grey);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
 
-    .release {
-      padding: 90px 0;
-      border-bottom: 1px solid var(--line);
-    }
+h1 {
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: 500;
+  letter-spacing: -3.5px;
+  line-height: 1.08;
+  margin-bottom: 30px;
+}
 
-    .release-heading {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 35px;
-    }
+.intro {
+  max-width: 700px;
+  font-size: 18px;
+  line-height: 1.65;
+  color: #555;
+  margin-bottom: 65px;
+}
 
-    .release-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: 7vw;
-      align-items: center;
-    }
+.content-section {
+  margin-top: 90px;
+}
 
-    .cover {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      aspect-ratio: 1 / 1;
-      overflow: hidden;
-      background: #eeeeee;
-    }
+.content-section h2 {
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: -1.5px;
+  line-height: 1.2;
+  margin-bottom: 28px;
+}
 
-    .cover img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
+.content-section p {
+  max-width: 740px;
+  font-size: 16px;
+  line-height: 1.75;
+  margin-bottom: 28px;
+  color: #454545;
+}
 
-    .cover-placeholder {
-      font-size: clamp(28px, 5vw, 65px);
-      font-weight: 700;
-      text-align: center;
-      letter-spacing: -3px;
-    }
+.featured {
+  margin-top: 45px;
+  padding: 35px;
+  background: var(--soft);
+}
 
-    .release-info h2 {
-      margin: 15px 0;
-      font-size: clamp(30px, 5vw, 62px);
-      font-weight: 400;
-      letter-spacing: -3px;
-      line-height: 1;
-    }
+.featured-art {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #ededed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  overflow: hidden;
+}
 
-    .release-info p {
-      margin-bottom: 30px;
-      color: var(--secondary);
-      font-size: 12px;
-    }
+.featured-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 
-    .discography {
-      padding: 90px 0;
-      border-bottom: 1px solid var(--line);
-    }
+.art-placeholder {
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  text-align: center;
+}
 
-    .discography-list {
-      margin-top: 35px;
-    }
+.featured h3 {
+  font-size: 29px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  margin: 12px 0;
+}
 
-    .album {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      padding: 24px 0;
-      border-top: 1px solid var(--line);
-    }
+.featured p {
+  font-size: 14px;
+  color: var(--grey);
+  margin-bottom: 22px;
+}
 
-    .album h3 {
-      font-size: clamp(20px, 3vw, 32px);
-      font-weight: 400;
-      letter-spacing: -1px;
-    }
+.text-link {
+  display: inline-block;
+  font-size: 13px;
+  border-bottom: 1px solid var(--black);
+  padding-bottom: 5px;
+}
 
-    .album span {
-      color: var(--secondary);
-      font-size: 11px;
-      white-space: nowrap;
-    }
+.discography {
+  margin-top: 100px;
+}
 
-    footer {
-      padding: 45px 5vw;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      font-size: 10px;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-    }
+.album {
+  padding: 25px 0;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
 
-    footer a {
-      padding-bottom: 4px;
-      border-bottom: 1px solid var(--foreground);
-    }
+.album h3 {
+  font-size: 17px;
+  font-weight: 500;
+}
 
-    @media (max-width: 700px) {
-      header {
-        height: 65px;
-      }
+.album span {
+  color: var(--grey);
+  font-size: 11px;
+  white-space: nowrap;
+}
 
-      .logo {
-        font-size: 21px;
-      }
+footer {
+  border-top: 1px solid var(--line);
+  padding: 35px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: var(--grey);
+  letter-spacing: .5px;
+}
 
-      nav {
-        gap: 16px;
-      }
+footer a {
+  color: var(--black);
+}
 
-      nav a {
-        font-size: 9px;
-      }
+@media (max-width: 800px) {
+  header {
+    padding: 0 6%;
+  }
 
-      .hero {
-        min-height: 55vh;
-      }
+  main {
+    padding: 0 6%;
+  }
 
-      .hero h1 {
-        letter-spacing: -0.08em;
-      }
+  .page-grid {
+    grid-template-columns: 1fr;
+  }
 
-      .hero-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-      }
+  .sidebar {
+    padding: 45px 0 0;
+  }
 
-      .release,
-      .discography {
-        padding: 65px 0;
-      }
+  .sidebar-item {
+    display: inline-block;
+    margin-right: 20px;
+    border: 0;
+  }
 
-      .release-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-      }
+  .content {
+    padding: 65px 0 80px;
+  }
 
-      footer {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-    }
+  h1 {
+    font-size: clamp(44px, 10vw, 65px);
+  }
 
-    /* XIMERMJ CUSTOM CURSOR */
+  .intro {
+    font-size: 16px;
+    margin-bottom: 50px;
+  }
+
+  .content-section {
+    margin-top: 70px;
+  }
+
+  .content-section h2 {
+    font-size: 29px;
+  }
+
+  .featured {
+    padding: 20px;
+  }
+
+  footer {
+    padding: 30px 6%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    height: 70px;
+  }
+
+  nav {
+    gap: 17px;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+
+  .sidebar-item {
+    font-size: 10px;
+    margin-right: 10px;
+  }
+
+  .album h3 {
+    font-size: 15px;
+  }
+}
+
+  /* XIMERMJ CUSTOM CURSOR */
 
 body {
   cursor: url("ximermj-cursor.png") 0 0, auto;
@@ -284,90 +333,93 @@ a, button {
   cursor: url("ximermj-cursor.png") 0 0, pointer;
 }
 
-    
-  </style>
+  
+</style>
 </head>
 
 <body>
 
-  <header>
-    <a href="#" class="logo">XIMERMJ</a>
+<header>
+  <a href="#" class="logo">XIMERMJ</a>
 
-    <nav>
-      <a href="#music">Music</a>
-      <a href="https://instagram.com/ximermj" target="_blank" rel="noopener noreferrer">Instagram</a>
-    </nav>
-  </header>
+  <nav>
+    <a href="#music">Music</a>
+    <a href="https://instagram.com/ximermj" target="_blank" rel="noopener noreferrer">Instagram</a>
+  </nav>
+</header>
 
-  <main>
+<main>
 
-    <section class="hero">
-      <div class="eyebrow">Independent electronic music</div>
+  <div class="page-grid">
 
-      <h1>XIMERMJ</h1>
+    <aside class="sidebar">
+      <div class="sidebar-label">XIMERMJ</div>
 
-      <div class="hero-bottom">
+      <a class="sidebar-item" href="#about">Overview</a>
+      <a class="sidebar-item" href="#music">Latest release</a>
+      <a class="sidebar-item" href="#discography">Discography</a>
+      <a class="sidebar-item" href="mailto:jmr7100@icloud.com">Contact</a>
+    </aside>
+
+    <div class="content">
+
+      <section id="about">
+        <div class="eyebrow">Independent electronic music</div>
+
+        <h1>XIMERMJ</h1>
+
+        <p class="intro">
+          An independent electronic music project by John Richner,
+          exploring electronic sound, texture and atmosphere.
+        </p>
+      </section>
+
+      <section class="content-section" id="music">
+
+        <div class="eyebrow">01 / Latest release</div>
+
+        <h2>Desert Distortion</h2>
+
         <p>
-          Electronic music by XIMERMJ.
-          Independent. Buffalo, New York.
+          The third EP from XIMERMJ. Released in 2026.
         </p>
 
-        <a
-          class="text-link"
-          href="https://open.spotify.com/artist/3HF0pRkcW2264iFUOstWv4"
-          target="_blank"
-          rel="noopener noreferrer">
-          Listen to the music ↗
-        </a>
-      </div>
-    </section>
+        <div class="featured">
 
-    <section class="release" id="music">
+          <a href="https://richner-records.bandcamp.com/album/desert-distortion-ep"
+             target="_blank"
+             rel="noopener noreferrer">
 
-      <div class="release-heading">
-        <span class="section-label">Selected release</span>
-        <span class="section-label">2026</span>
-      </div>
+            <div class="featured-art">
+              <!-- Replace with your actual cover image -->
+              <div class="art-placeholder">
+                DESERT DISTORTION
+              </div>
+            </div>
 
-      <div class="release-grid">
-
-        <a
-          class="cover"
-          href="https://richner-records.bandcamp.com/album/desert-distortion-ep"
-          target="_blank"
-          rel="noopener noreferrer">
-
-          <!-- Replace this placeholder with your actual cover artwork -->
-          <div class="cover-placeholder">
-            DESERT<br>DISTORTION
-          </div>
-
-        </a>
-
-        <div class="release-info">
-          <div class="section-label">EP / 2026</div>
-
-          <h2>Desert Distortion</h2>
-
-          <p>XIMERMJ</p>
-
-          <a
-            class="text-link"
-            href="https://richner-records.bandcamp.com/album/desert-distortion-ep"
-            target="_blank"
-            rel="noopener noreferrer">
-            Explore release ↗
           </a>
+
+          <div class="eyebrow">XIMERMJ / EP / 2026</div>
+
+          <h3>Desert Distortion</h3>
+
+          <p>Available now.</p>
+
+          <a class="text-link"
+             href="https://richner-records.bandcamp.com/album/desert-distortion-ep"
+             target="_blank"
+             rel="noopener noreferrer">
+            View release →
+          </a>
+
         </div>
+      </section>
 
-      </div>
-    </section>
+      <section class="content-section discography" id="discography">
 
-    <section class="discography">
+        <div class="eyebrow">02 / Catalogue</div>
 
-      <div class="section-label">Discography</div>
-
-      <div class="discography-list">
+        <h2>Selected discography</h2>
 
         <div class="album">
           <h3>Desert Distortion</h3>
@@ -384,18 +436,18 @@ a, button {
           <span>2025 / EP 01</span>
         </div>
 
-      </div>
-    </section>
+      </section>
 
-  </main>
+    </div>
+  </div>
 
-  <footer>
-    <span>© 2026 XIMERMJ</span>
+</main>
 
-    <a href="mailto:jmr7100@icloud.com">Contact</a>
-
-    <span>Richner Records LLC</span>
-  </footer>
+<footer>
+  <span>© 2026 XIMERMJ</span>
+  <a href="mailto:jmr7100@icloud.com">Contact</a>
+  <span>Richner Records LLC</span>
+</footer>
 
 </body>
 </html>

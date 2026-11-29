@@ -13,15 +13,13 @@
 
 <style>
 :root {
-  --black: #0B1119;
-  --navy: #172635;
-  --white: #F1EEF0;
-  --paper: #E5E8EC;
-  --blue: #849DB5;
-  --ice: #C9D9E8;
-  --orange: #F4B18D;
-  --grey: #8D9BA8;
-  --line: rgba(220,230,240,.2);
+  --black: #080808;
+  --dark: #151515;
+  --white: #F5F5F3;
+  --paper: #EAEAE8;
+  --grey: #929292;
+  --light-grey: #C8C8C6;
+  --line: rgba(255,255,255,.18);
 }
 
 * {
@@ -77,8 +75,6 @@ nav {
   letter-spacing: 2px;
 }
 
-.logo span { color: var(--blue); }
-
 .nav-links {
   display: flex;
   gap: 30px;
@@ -86,12 +82,14 @@ nav {
 
 .nav-links a {
   font-size: 10px;
-  color: var(--ice);
+  color: #BDBDBD;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
 
-.nav-links a:hover { color: var(--orange); }
+.nav-links a:hover {
+  color: white;
+}
 
 /* HERO */
 
@@ -100,12 +98,7 @@ nav {
   display: flex;
   align-items: center;
   padding: 100px 0;
-  background: linear-gradient(
-    125deg,
-    #080D13,
-    #172635 70%,
-    #26394C
-  );
+  background: #080808;
 }
 
 .hero-grid {
@@ -124,13 +117,13 @@ nav {
 
 .hero h1 span {
   display: block;
-  color: var(--blue);
+  color: #858585;
 }
 
 .hero p {
   margin-top: 35px;
-  color: var(--grey);
-  font-size: 13px;
+  color: #A0A0A0;
+  font-size: 12px;
   letter-spacing: 1px;
 }
 
@@ -138,30 +131,32 @@ nav {
   height: 420px;
   position: relative;
   overflow: hidden;
-  background: linear-gradient(
-    145deg,
-    #C8D8E5 0%,
-    #718DA8 40%,
-    #24394D 75%,
-    #0B1119 100%
-  );
+  background:
+    linear-gradient(
+      135deg,
+      #F1F1EF 0%,
+      #AFAFAF 28%,
+      #535353 60%,
+      #111111 100%
+    );
 }
 
 .hero-art::before {
   content: "";
   position: absolute;
-  width: 120%;
+  width: 130%;
   height: 45%;
-  left: -10%;
+  left: -15%;
   bottom: 15%;
   background: linear-gradient(
     90deg,
-    #E7EAED,
-    #F4B18D,
-    #AFC4D8
+    #E5E5E5,
+    #777777,
+    #222222
   );
   transform: rotate(-13deg);
-  opacity: .9;
+  opacity: .8;
+  filter: blur(1px);
 }
 
 .hero-art::after {
@@ -169,7 +164,7 @@ nav {
   position: absolute;
   bottom: 25px;
   left: 25px;
-  color: var(--black);
+  color: white;
   font-family: 'DM Mono', monospace;
   font-size: 12px;
   letter-spacing: 3px;
@@ -201,9 +196,9 @@ nav {
   min-height: 420px;
   background: linear-gradient(
     145deg,
-    #111923,
-    #718DA8 55%,
-    #E6E9EB
+    #080808,
+    #555555 50%,
+    #E4E4E2 100%
   );
   display: flex;
   align-items: center;
@@ -218,9 +213,9 @@ nav {
   position: absolute;
   width: 130%;
   height: 40%;
-  background: var(--orange);
+  background: #BDBDBD;
   transform: rotate(-22deg);
-  opacity: .85;
+  opacity: .65;
 }
 
 .release-art h2 {
@@ -229,10 +224,7 @@ nav {
   font-size: clamp(38px, 5vw, 65px);
   line-height: .95;
   letter-spacing: -3px;
-}
-
-.release-info .mono {
-  color: var(--steel, #708BA5);
+  color: white;
 }
 
 .release-info h2 {
@@ -243,7 +235,7 @@ nav {
 }
 
 .release-info p {
-  color: #626D75;
+  color: #666;
   font-size: 14px;
 }
 
@@ -258,8 +250,12 @@ nav {
   font-family: 'DM Mono', monospace;
   font-size: 10px;
   text-transform: uppercase;
-  border-bottom: 1px solid var(--blue);
+  border-bottom: 1px solid #777;
   padding-bottom: 6px;
+}
+
+.links a:hover {
+  color: #777;
 }
 
 /* DISCOGRAPHY */
@@ -275,7 +271,7 @@ nav {
   padding-bottom: 20px;
   border-bottom: 1px solid var(--line);
   margin-bottom: 45px;
-  color: var(--blue);
+  color: #B0B0B0;
 }
 
 .catalog {
@@ -287,7 +283,7 @@ nav {
 .record {
   min-height: 250px;
   padding: 25px;
-  border: 1px solid var(--line);
+  border: 1px solid #454545;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -295,13 +291,13 @@ nav {
 }
 
 .record:hover {
-  background: var(--navy);
-  border-color: var(--blue);
+  background: #222;
+  border-color: white;
   transform: translateY(-4px);
 }
 
 .record .year {
-  color: var(--blue);
+  color: #A0A0A0;
 }
 
 .record h3 {
@@ -310,13 +306,13 @@ nav {
 }
 
 .record .listen {
-  color: var(--orange);
+  color: #BDBDBD;
 }
 
 /* FOOTER */
 
 footer {
-  background: #080D13;
+  background: #050505;
   padding: 30px 0;
   border-top: 1px solid var(--line);
 }
@@ -340,7 +336,9 @@ footer {
   text-transform: uppercase;
 }
 
-.footer-links a:hover { color: var(--orange); }
+.footer-links a:hover {
+  color: white;
+}
 
 /* MOBILE */
 
@@ -350,7 +348,9 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .hero { padding: 85px 0; }
+  .hero {
+    padding: 85px 0;
+  }
 
   .hero h1 {
     font-size: clamp(70px, 15vw, 110px);
@@ -400,7 +400,7 @@ footer {
 
 <header>
   <nav class="container">
-    <a href="#" class="logo">XIMERMJ<span>.</span></a>
+    <a href="#" class="logo">XIMERMJ.</a>
 
     <div class="nav-links">
       <a href="#release">Release</a>
@@ -412,13 +412,11 @@ footer {
 
 <main>
 
-<!-- HOMEPAGE -->
-
 <section class="hero">
   <div class="container hero-grid">
 
     <div>
-      <div class="mono" style="color:#A9C1D6;margin-bottom:30px">
+      <div class="mono" style="color:#999;margin-bottom:30px">
         Independent Electronic Music / Buffalo, NY
       </div>
 
@@ -440,8 +438,6 @@ footer {
 
   </div>
 </section>
-
-<!-- FEATURED RELEASE -->
 
 <section class="release" id="release">
   <div class="container release-grid">
@@ -470,8 +466,6 @@ footer {
 
   </div>
 </section>
-
-<!-- MUSIC -->
 
 <section class="music" id="music">
   <div class="container">

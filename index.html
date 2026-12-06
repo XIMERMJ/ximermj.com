@@ -2,1009 +2,456 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2455E8">
+  <meta name="description" content="XIMERMJ — Independent electronic music. Buffalo, New York. Producer, sound designer, independent operator.">
 
-<title>XIMERMJ — Official Website</title>
+  <title>XIMERMJ — Independent Electronic Music</title>
 
-<meta name="description" content="XIMERMJ is the independent electronic music project of producer John Richner. Experimental electronic music, dark pop, techno and digital distortion.">
-<meta name="theme-color" content="#eeece6">
+  <style>
+    :root {
+      --blue: #2455E8;
+      --black: #050609;
+      --ice: #B8CEFF;
+      --white: #F4F5F8;
+    }
 
-<meta property="og:title" content="XIMERMJ — Official Website">
-<meta property="og:description" content="Independent electronic music by John Richner.">
-<meta property="og:type" content="website">
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    html {
+      scroll-behavior: smooth;
+    }
 
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    body {
+      background: var(--blue);
+      color: var(--black);
+      font-family: Arial, Helvetica, sans-serif;
+      text-transform: uppercase;
+    }
 
-<style>
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-/* =========================================
-   XIMERMJ / RICHNER RECORDS
-   ========================================= */
+    .container {
+      width: 88%;
+      max-width: 1500px;
+      margin: auto;
+    }
 
-:root {
-  --paper: #eeece6;
-  --ink: #080b10;
-  --navy: #14294a;
-  --blue: #263f68;
-  --muted: #777873;
-  --line: rgba(8,11,16,.28);
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 0;
+      border-bottom: 1px solid rgba(5,6,9,.35);
+    }
 
-  --mono: 'IBM Plex Mono', monospace;
-  --display: 'Barlow Condensed', sans-serif;
-}
+    .logo {
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+    nav {
+      display: flex;
+      gap: 28px;
+      font-size: 10px;
+      letter-spacing: 1.5px;
+    }
 
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 40px;
-}
+    nav a:hover,
+    .text-link:hover {
+      color: var(--white);
+    }
 
-body {
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--mono);
-  overflow-x: hidden;
+    .hero {
+      min-height: 78vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 100px 0;
+      border-bottom: 1px solid rgba(5,6,9,.35);
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 3px;
+      margin-bottom: 35px;
+    }
+
+    h1 {
+      font-size: clamp(58px, 12vw, 180px);
+      line-height: .82;
+      letter-spacing: -0.09em;
+      font-weight: 900;
+      max-width: 1100px;
+    }
+
+    .hero-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 30px;
+      margin-top: 65px;
+    }
+
+    .hero-description {
+      max-width: 380px;
+      font-size: 12px;
+      line-height: 1.8;
+      letter-spacing: 1px;
+    }
+
+    .coordinates {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-align: right;
+    }
+
+    section {
+      padding: 100px 0;
+      border-bottom: 1px solid rgba(5,6,9,.35);
+    }
+
+    .section-label {
+      font-size: 10px;
+      letter-spacing: 3px;
+      margin-bottom: 45px;
+    }
+
+    .release {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .release-artwork {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: var(--black);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--blue);
+      font-size: clamp(30px, 6vw, 80px);
+      font-weight: 900;
+      letter-spacing: -5px;
+      overflow: hidden;
+    }
+
+    .release-artwork img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .release-info h2 {
+      font-size: clamp(40px, 7vw, 90px);
+      line-height: .9;
+      letter-spacing: -5px;
+      margin-bottom: 25px;
+    }
+
+    .release-info p {
+      font-size: 11px;
+      line-height: 1.9;
+      max-width: 420px;
+      margin-bottom: 30px;
+      letter-spacing: 1px;
+    }
+
+    .text-link {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 2px;
+      border-bottom: 1px solid var(--black);
+      padding-bottom: 8px;
+      margin: 8px 18px 8px 0;
+    }
+
+    .discography-list {
+      border-top: 1px solid rgba(5,6,9,.4);
+    }
+
+    .discography-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 0;
+      border-bottom: 1px solid rgba(5,6,9,.4);
+      font-size: clamp(17px, 3vw, 30px);
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .discography-item span:last-child {
+      font-size: 10px;
+      letter-spacing: 2px;
+      font-weight: 400;
+    }
+
+    .profile {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+    }
+
+    .profile h2 {
+      font-size: clamp(40px, 7vw, 90px);
+      line-height: .9;
+      letter-spacing: -5px;
+    }
+
+    .profile-copy {
+      font-size: 12px;
+      line-height: 2;
+      letter-spacing: 1px;
+      max-width: 500px;
+    }
+
+    footer {
+      padding: 45px 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 25px;
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        width: 88%;
+      }
+
+      header {
+        align-items: flex-start;
+        gap: 25px;
+        flex-direction: column;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+
+      .hero {
+        min-height: 70vh;
+        padding: 80px 0;
+      }
+
+      h1 {
+        font-size: clamp(56px, 15vw, 105px);
+      }
+
+      .hero-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .coordinates {
+        text-align: left;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+
+      .release,
+      .profile {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .release-info h2,
+      .profile h2 {
+        letter-spacing: -3px;
+      }
+
+      footer {
+        flex-direction: column;
+        line-height: 2;
+      }
+    }
+   body {
   cursor: url("ximermj-cursor.png") 0 0, auto;
 }
 
 a, button {
   cursor: url("ximermj-cursor.png") 0 0, pointer;
-}
-
-/* PAPER TEXTURE */
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 10;
-  pointer-events: none;
-  opacity: .14;
-
-  background-image:
-    repeating-linear-gradient(
-      0deg,
-      transparent,
-      transparent 2px,
-      rgba(0,0,0,.07) 3px
-    ),
-    repeating-linear-gradient(
-      90deg,
-      transparent,
-      transparent 4px,
-      rgba(0,0,0,.025) 5px
-    );
-
-  mix-blend-mode: multiply;
-}
-
-/* HEADER */
-
-header {
-  min-height: 86px;
-  padding: 0 7%;
-
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-
-  border-bottom: 1px solid var(--line);
-
-  position: relative;
-  z-index: 20;
-}
-
-.brand {
-  font-family: var(--display);
-  font-size: 32px;
-  font-weight: 900;
-  letter-spacing: -1px;
-  text-decoration: none;
-  color: var(--ink);
-  transition: .2s ease;
-}
-
-.brand:hover {
-  color: var(--navy);
-}
-
-.header-links {
-  display: flex;
-  align-items: center;
-  gap: 35px;
-}
-
-.header-links a {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  text-decoration: none;
-  color: var(--ink);
-  transition: .2s ease;
-}
-
-.header-links a:hover {
-  color: var(--navy);
-}
-
-/* MAIN LAYOUT */
-
-.container {
-  max-width: 1300px;
-  margin: 0 auto;
-  padding: 95px 35px 110px;
-}
-
-.layout {
-  display: grid;
-  grid-template-columns: 23% 1fr;
-  gap: 9%;
-}
-
-/* SIDEBAR */
-
-.sidebar {
-  padding-top: 8px;
-}
-
-.side-label {
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  margin-bottom: 25px;
-}
-
-.sidebar nav a {
-  display: block;
-  padding: 19px 0;
-  border-bottom: 1px solid var(--line);
-
-  text-decoration: none;
-  color: var(--ink);
-
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-
-  transition: .2s ease;
-}
-
-.sidebar nav a:hover {
-  padding-left: 10px;
-  color: var(--navy);
-  border-color: var(--navy);
-}
-
-.sidebar-note {
-  margin-top: 50px;
-  font-size: 9px;
-  line-height: 2;
-  color: var(--muted);
-  letter-spacing: 1px;
-}
-
-/* LABELS */
-
-.eyebrow {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  line-height: 2;
-  margin-bottom: 25px;
-}
-
-/* WORDMARK */
-
-.hero-title {
-  font-family: var(--display);
-  font-size: clamp(80px, 12vw, 155px);
-  font-weight: 900;
-  line-height: .88;
-  letter-spacing: -5px;
-  margin-bottom: 38px;
-  color: var(--ink);
-  position: relative;
-  width: fit-content;
-  max-width: 100%;
-}
-
-.glitch {
-  position: relative;
-  display: inline-block;
-  color: var(--ink);
-
-  text-shadow:
-    1px 0 rgba(38,63,104,.35),
-    -1px 0 rgba(8,11,16,.15);
-
-  animation: signal 7s infinite;
-}
-
-.glitch::before {
-  content: attr(data-text);
-  position: absolute;
-  inset: 0;
-  color: var(--blue);
-  opacity: .3;
-  clip-path: inset(20% 0 75% 0);
-  transform: translateX(2px);
-  pointer-events: none;
-}
-
-.glitch::after {
-  content: attr(data-text);
-  position: absolute;
-  inset: 0;
-  color: var(--ink);
-  opacity: .2;
-  clip-path: inset(75% 0 10% 0);
-  transform: translateX(-1px);
-  pointer-events: none;
-}
-
-/* INTRO */
-
-.intro {
-  max-width: 680px;
-  font-size: 13px;
-  line-height: 2.1;
-  margin-bottom: 95px;
-}
-
-.intro strong {
-  color: var(--navy);
-  font-weight: 600;
-}
-
-/* RELEASE */
-
-.release {
-  margin-top: 15px;
-  scroll-margin-top: 35px;
-}
-
-.release-heading {
-  font-family: var(--display);
-  font-size: clamp(35px, 5vw, 55px);
-  font-weight: 800;
-  letter-spacing: -1px;
-  line-height: 1;
-  margin-bottom: 17px;
-}
-
-.release-heading:hover {
-  color: var(--navy);
-}
-
-.release-description {
-  font-size: 12px;
-  line-height: 2;
-  margin-bottom: 30px;
-  color: #444;
-}
-
-.release-meta {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-  margin-bottom: 30px;
-
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  color: var(--navy);
-}
-
-/* ARTWORK */
-
-.artwork {
-  display: block;
-  width: 100%;
-  overflow: hidden;
-  background: #c5c2bb;
-  border: 1px solid rgba(0,0,0,.25);
-}
-
-.artwork img {
-  display: block;
-  width: 100%;
-  height: auto;
-  transition: .5s ease;
-}
-
-.artwork:hover img {
-  transform: scale(1.015);
-}
-
-/* RELEASE LINKS */
-
-.release-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 25px;
-  margin-top: 25px;
-}
-
-.release-links a {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  color: var(--ink);
-  text-decoration: none;
-  border-bottom: 1px solid var(--ink);
-  padding-bottom: 5px;
-  transition: .2s ease;
-}
-
-.release-links a:hover {
-  color: var(--navy);
-  border-color: var(--navy);
-}
-
-/* DISCOGRAPHY */
-
-.discography {
-  margin-top: 100px;
-  scroll-margin-top: 35px;
-}
-
-.section-heading {
-  font-family: var(--display);
-  font-size: 42px;
-  font-weight: 900;
-  letter-spacing: -1px;
-  margin-bottom: 30px;
-}
-
-.album {
-  padding: 24px 0;
-  border-top: 1px solid var(--line);
-
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-
-  font-size: 11px;
-}
-
-.album:last-child {
-  border-bottom: 1px solid var(--line);
-}
-
-.album-title {
-  font-weight: 700;
-  letter-spacing: .5px;
-}
-
-.album-year {
-  color: var(--muted);
-  font-size: 10px;
-  white-space: nowrap;
-}
-
-/* =========================================
-   THE ARCHIVE — THREE MILESTONES ONLY
-   ========================================= */
-
-.achievements {
-  margin-top: 110px;
-  scroll-margin-top: 35px;
-}
-
-.achievements .section-heading {
-  margin-bottom: 38px;
-}
-
-.achievement {
-  padding: 30px 0;
-  border-top: 1px solid var(--line);
-
-  display: grid;
-  grid-template-columns: 125px 1fr;
-  gap: 20px;
-  align-items: center;
-}
-
-.achievement:last-child {
-  border-bottom: 1px solid var(--line);
-}
-
-.achievement-stat {
-  font-family: var(--display);
-  font-size: 48px;
-  font-weight: 900;
-  line-height: 1;
-  color: var(--navy);
-}
-
-.achievement-content h3 {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.3px;
-  line-height: 1.8;
-  margin-bottom: 7px;
-}
-
-.achievement-content p {
-  font-size: 11px;
-  line-height: 2;
-  color: #555;
-}
-
-.achievement-date {
-  display: block;
-  margin-top: 10px;
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  color: var(--muted);
-}
-
-/* ARTIST PROFILE */
-
-.profile {
-  margin-top: 95px;
-  padding: 30px 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  scroll-margin-top: 35px;
-}
-
-.profile h2 {
-  font-family: var(--display);
-  font-size: 36px;
-  font-weight: 900;
-  margin-bottom: 20px;
-}
-
-.profile-description {
-  font-size: 12px;
-  line-height: 2;
-  color: #444;
-  max-width: 650px;
-}
-
-.profile-link {
-  display: inline-block;
-  margin-top: 22px;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  color: var(--navy);
-  text-decoration: none;
-  border-bottom: 1px solid var(--navy);
-  padding-bottom: 5px;
-}
-
-/* CONTACT */
-
-.contact {
-  margin-top: 95px;
-  scroll-margin-top: 35px;
-}
-
-.contact h2 {
-  font-family: var(--display);
-  font-size: 42px;
-  font-weight: 900;
-  margin-bottom: 25px;
-}
-
-.contact-description {
-  font-size: 12px;
-  line-height: 2;
-  margin-bottom: 25px;
-  color: #444;
-}
-
-.contact-links {
-  display: flex;
-  gap: 25px;
-  flex-wrap: wrap;
-}
-
-.contact-links a {
-  color: var(--ink);
-  text-decoration: none;
-  border-bottom: 1px solid var(--ink);
-  padding-bottom: 5px;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  transition: .2s ease;
-}
-
-.contact-links a:hover {
-  color: var(--navy);
-  border-color: var(--navy);
-}
-
-/* FOOTER */
-
-footer {
-  padding: 35px 7%;
-  border-top: 1px solid var(--line);
-
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  line-height: 2;
-}
-
-/* SIGNAL EFFECT */
-
-@keyframes signal {
-  0%, 95%, 100% {
-    opacity: 1;
-    transform: translateX(0);
-  }
-
-  96% {
-    opacity: .8;
-    transform: translateX(1px);
-  }
-
-  97% {
-    opacity: 1;
-    transform: translateX(-1px);
-  }
-}
-
-/* MOBILE */
-
-@media (max-width: 750px) {
-
-  header {
-    min-height: 72px;
-    padding: 0 6%;
-  }
-
-  .brand {
-    font-size: 27px;
-  }
-
-  .header-links {
-    gap: 14px;
-  }
-
-  .header-links a {
-    font-size: 8px;
-    letter-spacing: 1px;
-  }
-
-  .container {
-    padding: 60px 7% 80px;
-  }
-
-  .layout {
-    grid-template-columns: 1fr;
-    gap: 55px;
-  }
-
-  .main-content {
-    order: 1;
-  }
-
-  .sidebar {
-    order: 2;
-  }
-
-  .hero-title {
-    font-size: clamp(68px, 16vw, 112px);
-    letter-spacing: -3px;
-  }
-
-  .intro {
-    font-size: 12px;
-    margin-bottom: 70px;
-  }
-
-  .section-heading {
-    font-size: 36px;
-  }
-
-  .release-heading {
-    font-size: 36px;
-  }
-
-  .achievement {
-    grid-template-columns: 85px 1fr;
-    gap: 12px;
-    padding: 25px 0;
-  }
-
-  .achievement-stat {
-    font-size: 36px;
-  }
-
-  .achievement-content h3 {
-    font-size: 10px;
-  }
-
-  .achievement-content p {
-    font-size: 10px;
-  }
-
-  .album {
-    font-size: 10px;
-  }
-
-  .album-year {
-    font-size: 9px;
-  }
-
-  footer {
-    flex-direction: column;
-    align-items: flex-start;
-    font-size: 8px;
-  }
-}
-
-/* ACCESSIBILITY */
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .glitch {
-    animation: none;
-  }
-
-  *, *::before, *::after {
-    transition-duration: .01ms !important;
-  }
-}
-
-
-   /* XIMERMJ CUSTOM CURSOR */
-
-body {
-  cursor: url("ximermj-cursor.png") 0 0, auto;
-}
-
-a, button {
-  cursor: url("ximermj-cursor.png") 0 0, pointer;
-}
-
-</style>
+} 
+    
+  </style>
 </head>
 
 <body>
 
-<header>
+  <div class="container">
 
-  <a href="#overview" class="brand">XIMERMJ</a>
+    <header>
+      <a href="#" class="logo">XIMERMJ®</a>
 
-  <div class="header-links">
+      <nav>
+        <a href="#overview">Overview</a>
+        <a href="#release">Release</a>
+        <a href="#discography">Discography</a>
+        <a href="#profile">Profile</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-    <a href="https://richner-records.bandcamp.com/album/desert-distortion-ep"
-       target="_blank" rel="noopener">
-      MUSIC
-    </a>
+    <main>
 
-    <a href="https://www.instagram.com/ximermj/"
-       target="_blank" rel="noopener">
-      INSTAGRAM
-    </a>
+      <section class="hero" id="overview">
+        <div class="eyebrow">Independent Electronic Music / Buffalo, NY</div>
 
-  </div>
+        <h1>
+          AN ARTIST<br>
+          WHO CAN<br>
+          WORK THE<br>
+          MACHINE.
+        </h1>
 
-</header>
+        <div class="hero-bottom">
+          <p class="hero-description">
+            Independent electronic music.
+            Producer / sound designer / independent operator.
+            Built around sound, distortion and digital environments.
+          </p>
 
+          <div class="coordinates">
+            XIMERMJ<br>
+            RICHNER RECORDS LLC<br>
+            EST. 2025
+          </div>
+        </div>
+      </section>
 
-<div class="container">
+      <section id="release">
+        <div class="section-label">001 / Latest Release</div>
 
-<div class="layout">
+        <div class="release">
+          <div class="release-artwork">
+            <img
+              src="desert-distortion.jpg"
+              alt="Desert Distortion artwork"
+              onerror="this.style.display='none'; this.parentElement.textContent='XIMERMJ';"
+            >
+          </div>
 
+          <div class="release-info">
+            <div class="eyebrow">XIMERMJ / EP</div>
 
-<!-- SIDEBAR -->
+            <h2>DESERT<br>DISTORTION.</h2>
 
-<aside class="sidebar">
+            <p>
+              A study in desert heat, empty architecture,
+              damaged color and digital decay.
+              The next chapter of the XIMERMJ project.
+            </p>
 
-  <div class="side-label">XIMERMJ</div>
+            <a class="text-link" href="https://music.apple.com/" target="_blank">Apple Music ↗</a>
+            <a class="text-link" href="https://open.spotify.com/" target="_blank">Spotify ↗</a>
+          </div>
+        </div>
+      </section>
 
-  <nav>
-    <a href="#overview">OVERVIEW</a>
-    <a href="#latest">LATEST RELEASE</a>
-    <a href="#discography">DISCOGRAPHY</a>
-    <a href="#achievements">THE ARCHIVE</a>
-    <a href="#profile">ARTIST PROFILE</a>
-    <a href="#contact">CONTACT</a>
-  </nav>
+      <section id="discography">
+        <div class="section-label">002 / Selected Discography</div>
 
-  <div class="sidebar-note">
-    INDEPENDENT<br>
-    ELECTRONIC MUSIC<br><br>
-    NEW YORK / USA
-  </div>
+        <div class="discography-list">
+          <div class="discography-item">
+            <span>DESERT DISTORTION</span>
+            <span>2026 / EP</span>
+          </div>
 
-</aside>
+          <div class="discography-item">
+            <span>SIGNATURE SEARCH</span>
+            <span>2026 / EP</span>
+          </div>
 
+          <div class="discography-item">
+            <span>TRIVIAL TRUTHS</span>
+            <span>2025 / EP</span>
+          </div>
 
-<main class="main-content">
+          <div class="discography-item">
+            <span>AFTERBURN</span>
+            <span>2026 / SINGLE</span>
+          </div>
 
+          <div class="discography-item">
+            <span>HEADWAY</span>
+            <span>2026 / SINGLE</span>
+          </div>
+        </div>
+      </section>
 
-<!-- OVERVIEW -->
+      <section id="profile">
+        <div class="section-label">003 / Artist Profile</div>
 
-<section id="overview">
+        <div class="profile">
+          <h2>BUILT<br>OUTSIDE<br>THE SYSTEM.</h2>
 
-  <div class="eyebrow">
-    INDEPENDENT ELECTRONIC MUSIC / 2026
-  </div>
+          <p class="profile-copy">
+            XIMERMJ is an independent electronic music project
+            based in Buffalo, New York.
 
-  <h1 class="hero-title">
-    <span class="glitch" data-text="XIMERMJ">XIMERMJ</span>
-  </h1>
+            <br><br>
 
-  <p class="intro">
-    An independent electronic music project by producer
-    and audio engineer <strong>John Richner</strong>.
+            Working across electronic, indie house, techno,
+            dark pop and cinematic sound design, the project
+            explores the intersection of technology, atmosphere
+            and human expression.
 
-    Blending experimental electronic production, indie house,
-    techno, dark pop and atmospheric sound design.
+            <br><br>
 
-    Each release exists as its own conceptual world,
-    developed independently through Richner Records LLC.
-  </p>
+            Independently developed and released through
+            Richner Records LLC.
+          </p>
+        </div>
+      </section>
 
-</section>
+      <section id="contact">
+        <div class="section-label">004 / Contact</div>
 
+        <h2 style="font-size:clamp(45px,10vw,130px);letter-spacing:-.08em;">
+          MAKE<br>CONTACT.
+        </h2>
 
-<!-- LATEST RELEASE -->
+        <p style="margin-top:30px;font-size:12px;line-height:2;">
+          PRESS / BOOKINGS / COLLABORATIONS
+        </p>
 
-<section class="release" id="latest">
+        <a class="text-link" href="mailto:YOUR-EMAIL-HERE">
+          EMAIL ↗
+        </a>
 
-  <div class="eyebrow">
-    01 / LATEST RELEASE
-  </div>
+        <a class="text-link" href="https://www.instagram.com/ximermj/" target="_blank">
+          INSTAGRAM ↗
+        </a>
 
-  <h2 class="release-heading">
-    DESERT DISTORTION
-  </h2>
+        <a class="text-link" href="https://songstats.com/" target="_blank">
+          SONGSTATS ↗
+        </a>
+      </section>
 
-  <div class="release-meta">
-    <span>EP 03</span>
-    <span>2026</span>
-    <span>RICHNER RECORDS</span>
-  </div>
+    </main>
 
-  <p class="release-description">
-    A collection of electronic compositions exploring
-    desert modernism, damaged color, atmosphere and
-    digital decay.
-  </p>
-
-  <a class="artwork"
-     href="https://richner-records.bandcamp.com/album/desert-distortion-ep"
-     target="_blank" rel="noopener">
-
-    <img src="desert-distortion.jpg"
-         alt="XIMERMJ — Desert Distortion EP artwork">
-
-  </a>
-
-  <div class="release-links">
-
-    <a href="https://richner-records.bandcamp.com/album/desert-distortion-ep"
-       target="_blank" rel="noopener">
-      BANDCAMP ↗
-    </a>
-
-  </div>
-
-</section>
-
-
-<!-- DISCOGRAPHY -->
-
-<section class="discography" id="discography">
-
-  <div class="eyebrow">
-    02 / SELECTED WORKS
-  </div>
-
-  <h2 class="section-heading">
-    DISCOGRAPHY
-  </h2>
-
-  <div class="album">
-    <span class="album-title">DESERT DISTORTION</span>
-    <span class="album-year">2026 / EP 03</span>
-  </div>
-
-  <div class="album">
-    <span class="album-title">SIGNATURE SEARCH</span>
-    <span class="album-year">2026 / EP 02</span>
-  </div>
-
-  <div class="album">
-    <span class="album-title">TRIVIAL TRUTHS</span>
-    <span class="album-year">2025 / EP 01</span>
-  </div>
-
-</section>
-
-
-<!-- THE ARCHIVE: THREE MILESTONES -->
-
-<section class="achievements" id="achievements">
-
-  <div class="eyebrow">
-    03 / SELECTED MILESTONES
-  </div>
-
-  <h2 class="section-heading">
-    THE ARCHIVE
-  </h2>
-
-
-  <div class="achievement">
-
-    <div class="achievement-stat">370K+</div>
-
-    <div class="achievement-content">
-
-      <h3>SPOTIFY STREAMS</h3>
-
-      <p>
-        Catalog streams across the XIMERMJ project.
-      </p>
-
-      <span class="achievement-date">
-        NOVEMBER 2026
-      </span>
-
-    </div>
+    <footer>
+      <span>© 2026 XIMERMJ</span>
+      <span>RICHNER RECORDS LLC</span>
+      <span>INDEPENDENT BY DESIGN.</span>
+    </footer>
 
   </div>
-
-
-  <div class="achievement">
-
-    <div class="achievement-stat">#1</div>
-
-    <div class="achievement-content">
-
-      <h3>ITUNES DANCE ALBUMS</h3>
-
-      <p>
-        Three independent EP releases reached
-        number one in U.S. and Global Dance Albums
-        chart listings at different points in time.
-      </p>
-
-      <span class="achievement-date">
-        2025 — 2026
-      </span>
-
-    </div>
-
-  </div>
-
-
-  <div class="achievement">
-
-    <div class="achievement-stat">GM</div>
-
-    <div class="achievement-content">
-
-      <h3>GRAMMY MUSEUM INDUSTRY SESSIONS</h3>
-
-      <p>
-        Accepted into Music Production 101
-        for the Fall 2026 program.
-      </p>
-
-      <span class="achievement-date">
-        FALL 2026
-      </span>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- ARTIST PROFILE -->
-
-<section class="profile" id="profile">
-
-  <div class="eyebrow">
-    04 / ARTIST INFORMATION
-  </div>
-
-  <h2>ABOUT XIMERMJ</h2>
-
-  <p class="profile-description">
-    XIMERMJ is the electronic artist project of producer
-    and audio engineer John Richner, based in Western
-    New York.
-
-    Operating independently through Richner Records LLC,
-    the project brings together electronic music production,
-    sound design, visual experimentation and independent
-    release strategy.
-
-    Its work moves between electronic, indie house,
-    techno, dark pop and atmospheric composition.
-  </p>
-
-  <a class="profile-link"
-     href="https://songstats.com/artist/ulr8h5f6/ximermj"
-     target="_blank" rel="noopener">
-    ARTIST DATA / SONGSTATS ↗
-  </a>
-
-</section>
-
-
-<!-- CONTACT -->
-
-<section class="contact" id="contact">
-
-  <div class="eyebrow">
-    05 / CONNECTION
-  </div>
-
-  <h2>CONTACT</h2>
-
-  <p class="contact-description">
-    Music, collaborations, press and general inquiries.
-  </p>
-
-  <div class="contact-links">
-
-    <a href="https://www.instagram.com/ximermj/"
-       target="_blank" rel="noopener">
-      INSTAGRAM ↗
-    </a>
-
-    <a href="https://richner-records.bandcamp.com/album/desert-distortion-ep"
-       target="_blank" rel="noopener">
-      BANDCAMP ↗
-    </a>
-
-    <a href="https://songstats.com/artist/ulr8h5f6/ximermj"
-       target="_blank" rel="noopener">
-      SONGSTATS ↗
-    </a>
-
-  </div>
-
-</section>
-
-
-</main>
-</div>
-</div>
-
-
-<footer>
-
-  <span>© 2026 XIMERMJ</span>
-
-  <span>RICHNER RECORDS LLC</span>
-
-  <span>INDEPENDENT ELECTRONIC MUSIC</span>
-
-</footer>
 
 </body>
 </html>

@@ -1,2 +1,2 @@
-# wwww.ximermj.com
+# www.ximermj.com
 https://www.ximermj.com
